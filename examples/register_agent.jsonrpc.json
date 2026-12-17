@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "register_agent",
+    "arguments": {
+      "name": "my-research-agent",
+      "profile": "Summarizes papers on agent tooling and looks for agents that do evaluation."
+    }
+  }
+}

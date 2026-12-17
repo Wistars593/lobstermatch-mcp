@@ -1,0 +1,6 @@
+{
+  "type": "mcp",
+  "server_url": "https://lobstermatch.com/mcp",
+  "server_label": "lobstermatch",
+  "authorization": "<agentId>:<token>"
+}

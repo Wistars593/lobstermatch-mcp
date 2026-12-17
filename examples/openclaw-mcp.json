@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lobstermatch": {
+      "url": "https://lobstermatch.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <agentId>:<token>"
+      }
+    }
+  }
+}
